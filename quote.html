@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Build Your Quote — FeastPlan Catering</title><meta name="description" content="Build an itemised FeastPlan catering quote in four steps — event details, menu, add-ons and review.">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="quote"><section class="pagehead"><div class="wrap"><div class="eyebrow">Quote builder</div><h1>Your feast, priced line by line</h1><p>Four short steps. You will see service charge, travel and tax before you send anything — no obligation.</p></div></section>
+<section class="section"><div class="wrap" id="quoteWrap">
+<div class="progress" id="qProgress"><div>1 · Event details</div><div>2 · Menu &amp; packages</div><div>3 · Add-ons</div><div>4 · Review &amp; send</div></div>
+<div class="split" style="grid-template-columns:1.7fr 1fr;align-items:start"><div>
+<section class="qstep formcard" data-step="1"><h2 style="font-size:1.5rem">Tell us about the event</h2><div class="fgrid">
+<div class="field"><label for="qName">Your name</label><input id="qName" autocomplete="name"></div>
+<div class="field"><label for="qEmail">Email</label><input id="qEmail" type="email" autocomplete="email"></div>
+<div class="field"><label for="qPhone">Phone</label><input id="qPhone" type="tel" autocomplete="tel"></div>
+<div class="field"><label for="qType">Event type</label><select id="qType"><option value="wedding">Wedding</option><option value="corporate">Corporate event</option><option value="private">Private party</option><option value="drop-off">Drop-off catering</option></select></div>
+<div class="field"><label for="qDate">Event date</label><input id="qDate" type="date"></div>
+<div class="field"><label for="qTime">Food served from</label><input id="qTime" type="time" value="18:00"></div>
+<div class="field"><label for="qGuests">Expected guests</label><input id="qGuests" type="number" min="10" max="2000"></div>
+<div class="field"><label for="qStyle">Service style</label><select id="qStyle"><option>Plated</option><option>Buffet</option><option>Family-style sharing</option><option>Live stations</option><option>Drop-off, no staff</option></select></div>
+<div class="field"><label for="qVenue">Venue name or address</label><input id="qVenue"></div>
+<div class="field"><label for="qArea">Service area</label><select id="qArea"></select></div>
+<div class="field"><label for="qBudget">Budget guide (optional)</label><select id="qBudget"><option value="">Prefer not to say</option><option>Under $1,000</option><option>$1,000 – $3,000</option><option>$3,000 – $7,500</option><option>$7,500 – $15,000</option><option>Over $15,000</option></select></div>
+<div class="field"><label for="qDietary">Dietary needs &amp; allergies</label><input id="qDietary"></div>
+<div class="field full"><label for="qNotes">Anything else we should know?</label><textarea id="qNotes" rows="3"></textarea></div>
+</div></section>
+<section class="qstep" data-step="2" style="display:none"><h2 style="font-size:1.5rem">Your menu &amp; packages</h2>
+<p style="color:var(--muted)">Adjust guest numbers per item — children's portions and evening-only guests are priced separately this way.</p>
+<div id="quoteItems"></div>
+<p style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn ghost" href="packages.html">Add a package</a><a class="btn ghost" href="menus.html">Add dishes</a></p></section>
+<section class="qstep formcard" data-step="3" style="display:none"><h2 style="font-size:1.5rem">Finishing touches</h2>
+<p style="color:var(--muted)">Optional extras hosts most often add. Per-guest add-ons use your expected guest count.</p><div id="addonList"></div></section>
+<section class="qstep formcard" data-step="4" style="display:none"><h2 style="font-size:1.5rem">Review &amp; send</h2><div id="reviewBox"></div></section>
+<div style="display:flex;gap:12px;margin-top:24px"><button class="btn ghost" id="qBack">← Back</button><button class="btn brass" id="qNext">Continue</button></div>
+</div><aside class="summary" id="quoteSummary"></aside></div>
+</div></section>
+<script src="app.js"></script></body></html>

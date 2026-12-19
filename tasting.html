@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book a Tasting — FeastPlan Catering</title><meta name="description" content="Book a FeastPlan menu tasting at the Olive Yard kitchen — $45, credited against your booking.">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="tasting"><section class="pagehead"><div class="wrap"><div class="eyebrow">Tastings</div><h1>Taste before you commit</h1><p>Ninety minutes at our Olive Yard kitchen: your shortlisted menu, wine and soft pairings, and a planning session with your event manager.</p></div></section>
+<section class="section"><div class="wrap split" style="align-items:start">
+<div><img src="images/4253297.jpg" alt="FeastPlan chefs at the kitchen pass" style="border-radius:var(--r);box-shadow:var(--shadow)">
+<h2 style="margin-top:30px">How tastings work</h2><ul class="checks">
+<li>$45 for up to 6 people, credited in full against your event booking</li>
+<li>Your shortlisted dishes cooked exactly as they will be on the day</li>
+<li>Dietary versions tasted side by side, so nobody gets an afterthought plate</li>
+<li>Table styling, linen and glassware options to see in person</li>
+<li>Reschedule free of charge up to 72 hours before</li></ul></div>
+<div class="formcard" id="tastingWrap"><h2 style="font-size:1.5rem">Book your tasting</h2>
+<form id="tastingForm"><div class="fgrid">
+<div class="field full"><label for="tPackage">Menu you would like to taste</label><select id="tPackage"></select></div>
+<div class="field"><label for="tName">Your name</label><input id="tName" autocomplete="name"></div>
+<div class="field"><label for="tEmail">Email</label><input id="tEmail" type="email" autocomplete="email"></div>
+<div class="field"><label for="tPhone">Phone</label><input id="tPhone" type="tel" autocomplete="tel"></div>
+<div class="field"><label for="tGuests">People attending (2–6)</label><input id="tGuests" type="number" min="2" max="6" value="2"></div>
+<div class="field"><label for="tDate">Preferred date</label><input id="tDate" type="date"></div>
+<div class="field"><label>Time slot</label><div class="chips" id="slotChips"></div></div>
+<div class="field full"><label for="tDietary">Dietary needs for the tasting</label><input id="tDietary"></div>
+</div><button class="btn brass" type="submit" style="margin-top:20px">Book my tasting — $45</button>
+<p style="color:var(--muted);font-size:.9rem">Payable on the day by card, or added to your event invoice. Credited in full when you book your event.</p></form></div>
+</div></section>
+<script src="app.js"></script></body></html>

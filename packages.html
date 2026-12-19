@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Catering Packages — FeastPlan Catering</title><meta name="description" content="Nine FeastPlan packages for weddings, corporate events, private parties and drop-off catering.">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="packages"><section class="pagehead"><div class="wrap"><div class="eyebrow">Packages</div><h1>Nine ways to feed a crowd</h1><p>Every package lists its per-guest price, minimum, staffing and inclusions. Tick two or three to compare them side by side.</p></div></section>
+<section class="section"><div class="wrap">
+<div style="display:flex;gap:14px;flex-wrap:wrap;align-items:end;justify-content:space-between;margin-bottom:22px">
+<div class="chips" id="typeChips">
+<button class="chip on" data-type="all">All packages</button><button class="chip" data-type="wedding">Weddings</button>
+<button class="chip" data-type="corporate">Corporate</button><button class="chip" data-type="private">Private parties</button>
+<button class="chip" data-type="drop-off">Drop-off</button></div>
+<div class="field"><label for="sortF">Sort by</label><select id="sortF"><option value="featured">Most booked</option><option value="price-asc">Price, low to high</option><option value="price-desc">Price, high to low</option><option value="rating">Highest rated</option><option value="min">Smallest minimum</option></select></div></div>
+<p id="pkgCount" style="color:var(--muted)"></p>
+<div class="grid g3" id="pkgGrid"></div><div id="compareBox"></div>
+<div class="notice" style="margin-top:36px"><b>How pricing works:</b> package price × guests, plus a 12% service charge (staff, setup and clear-down), travel for your area, and 8% tax. Your quote shows every line before you commit — see <a href="policies.html">booking policies</a>.</div>
+</div></section>
+<script src="app.js"></script></body></html>

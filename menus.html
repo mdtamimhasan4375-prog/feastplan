@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Menus & Dishes — FeastPlan Catering</title><meta name="description" content="Browse 24 FeastPlan dishes with per-guest prices, dietary options and allergen information.">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="menus"><section class="pagehead"><div class="wrap"><div class="eyebrow">Menus</div><h1>Dishes for every table</h1><p>Per-guest prices, dietary options and allergens up front. Add dishes to your quote and we will build the full estimate around them.</p></div></section>
+<section class="section"><div class="wrap">
+<div class="toolbar">
+<div class="field" style="flex:2;min-width:200px"><label for="q">Search dishes</label><input id="q" type="search" autocomplete="off"></div>
+<div class="field"><label for="evF">Event type</label><select id="evF"><option value="all">All events</option><option value="wedding">Weddings</option><option value="corporate">Corporate</option><option value="private">Private parties</option><option value="drop-off">Drop-off</option></select></div>
+<div class="field"><label for="dietF">Dietary</label><select id="dietF"><option value="all">Any</option><option value="vegetarian">Vegetarian</option><option value="vegan">Vegan</option><option value="gluten-free">Gluten-free</option><option value="halal">Halal option</option></select></div>
+<div class="field"><label for="sortF">Sort by</label><select id="sortF"><option value="featured">Most loved</option><option value="price-asc">Price, low to high</option><option value="price-desc">Price, high to low</option><option value="rating">Highest rated</option><option value="name">Name A–Z</option></select></div>
+</div>
+<div class="chips" id="catChips" style="margin-bottom:14px"></div>
+<p id="menuCount" style="color:var(--muted)"></p>
+<div class="grid g3" id="menuGrid"></div>
+<div class="notice" style="margin-top:36px"><b>Allergies and dietary needs:</b> every dish lists its major allergens. Tell us about allergies in your quote and those portions are prepared separately, sealed and labelled with the guest's name. Halal meat is sourced from certified suppliers on request at no extra cost.</div>
+</div></section>
+<script src="app.js"></script></body></html>

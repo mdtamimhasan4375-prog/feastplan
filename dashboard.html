@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My Account — FeastPlan Catering</title><meta name="description" content="Your FeastPlan quotes, tastings, saved dishes and profile.">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="dashboard"><section class="pagehead"><div class="wrap"><div class="eyebrow">My account</div><h1>Welcome back</h1><p>Track quote requests, manage tastings and keep your saved dishes in one place.</p></div></section>
+<section class="section"><div class="wrap" id="dashWrap">
+<h2 style="font-size:1.6rem">Hello, <span id="dashName"></span></h2>
+<div class="grid g4" id="dashStats" style="margin:22px 0 30px"></div>
+<div class="tabs" id="dashTabs">
+<button class="chip on" data-tab="quotes">My quotes &amp; bookings</button>
+<button class="chip" data-tab="tastings">My tastings</button>
+<button class="chip" data-tab="saved">Saved dishes &amp; packages</button>
+<button class="chip" data-tab="profile">Profile &amp; settings</button></div>
+<div id="tabQuotes"><div id="quotesList"></div></div>
+<div id="tabTastings" style="display:none"><div id="tastingsList"></div></div>
+<div id="tabSaved" style="display:none"><div class="grid g3" id="savedGrid"></div></div>
+<div id="tabProfile" style="display:none"><div class="formcard"><h3>Profile settings</h3><form id="profileForm"></form></div></div>
+</div></section>
+<script src="app.js"></script></body></html>
